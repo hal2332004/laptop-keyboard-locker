@@ -17,10 +17,9 @@ On most Windows laptops (such as Dell, HP, Lenovo, etc.), the built-in keyboard 
 
 ## Common Use Cases
 
-- **Using an external keyboard on top of the laptop:** Place a mechanical or compact USB/Bluetooth keyboard directly over the laptop's built-in keyboard to save desk space without accidental keypresses underneath.
-- **Kids or pets watching YouTube / movies:** Lock the built-in keyboard so children or pets touching the keys cannot exit fullscreen, close tabs, or trigger shortcuts, while keeping the touchpad/mouse usable.
-- **Cleaning your keyboard:** Wipe down dust or keys safely while your session stays open.
-- **Presentations, kiosks, or drawing tablets:** Prevent accidental laptop keystrokes while controlling the PC via mouse, touchpad, or external peripherals.
+1. **Limited Desk Space *(Primary Use Case)*:** Place a mechanical or external keyboard directly on top of your laptop's built-in keyboard to save desk space without triggering accidental keypresses underneath.
+2. **Preventing Accidental Keypresses by Children:** Lock the built-in keyboard while kids watch YouTube or cartoons so they cannot accidentally exit videos, close tabs, or trigger unintended shortcuts.
+3. **Cleaning the Laptop Keyboard:** Temporarily lock the keyboard while wiping down dust or cleaning keys to avoid typing random characters or triggering unwanted actions.
 
 ---
 
