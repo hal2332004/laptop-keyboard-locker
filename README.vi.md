@@ -33,6 +33,14 @@ Trên đa số laptop Windows (như Dell, HP, Lenovo...), bàn phím tích hợp
 
 ---
 
+## Vì sao chọn dự án này?
+
+- **Chỉ khóa bàn phím laptop (khác với các tool khóa chung):** Những công cụ phổ biến như `iwck` hay `Keyboard Lock` dùng hook toàn cục nên khóa *tất cả* bàn phím, bao gồm cả bàn phím rời USB. Dự án này chỉ lọc thiết bị nội bộ `ACPI\...` để bạn vẫn gõ bàn phím rời và dùng touchpad bình thường.
+- **Mã nguồn minh bạch trong 1 file (không lo tải `.exe` lạ dính virus):** Toàn bộ ứng dụng nằm gọn trong 1 file C# dễ đọc (`LaptopKeyboardLocker.cs`), không kết nối mạng, không ghi log. Bạn có thể tự kiểm tra code và biên dịch trực tiếp bằng trình biên dịch `csc.exe` có sẵn trên Windows 11 qua `build.bat`, không cần tải file `.exe` trôi nổi trên mạng. *(Driver lọc gốc được tải trực tiếp từ release chính thức `oblitum/Interception` trên GitHub.)*
+- **Dễ dàng tự custom:** Muốn đổi phím tắt, thêm hẹn giờ tự mở khóa, hoặc lọc thêm thiết bị khác chỉ cần sửa vài dòng trong `LaptopKeyboardLocker.cs` rồi chạy `build.bat` — không cần cài Visual Studio hay SDK nặng nề.
+
+---
+
 ## Tính năng nổi bật
 
 - **Chỉ khóa bàn phím laptop:** Tự động nhận diện bàn phím nội bộ chuẩn `ACPI\...`, giữ nguyên hoàn toàn bàn phím USB ngoài, bàn phím Bluetooth, touchpad và chuột.

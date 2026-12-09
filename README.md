@@ -33,6 +33,14 @@ On most Windows laptops (such as Dell, HP, Lenovo, etc.), the built-in keyboard 
 
 ---
 
+## Why This Project?
+
+- **Built-in keyboard only (unlike general lockers):** Tools like `iwck` or `Keyboard Lock` use global hooks that block *all* keyboards—including your external USB keyboard. This project filters only the internal `ACPI\...` device so you can keep typing on external keyboards and using your touchpad.
+- **Transparent single-file source (no sketchy `.exe` downloads):** The entire application lives in one readable C# file (`LaptopKeyboardLocker.cs`) with no network calls or logging. You can inspect the code and compile a clean executable yourself using Windows 11's built-in `csc.exe` via `build.bat`, avoiding unverified `.exe` binaries from random websites. *(The required kernel filter driver is fetched directly from the official `oblitum/Interception` GitHub release.)*
+- **Easy to customize:** Want a different hotkey, an auto-unlock timer, or extra device filtering? Edit a few lines in `LaptopKeyboardLocker.cs` and run `build.bat`—no Visual Studio or external SDK needed.
+
+---
+
 ## Features
 
 - **Targets only the built-in keyboard:** Automatically detects `ACPI\...` internal keyboards and leaves external USB keyboards, Bluetooth keyboards, touchpads, and mice untouched.
